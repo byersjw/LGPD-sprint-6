@@ -21,7 +21,7 @@ class Carousel {
                 Carousel.Next(); //start
                 Carousel._interval = setInterval(function(){ Carousel.Next(); },2000);
         } else {
-            throw "O método Star necessita receber um array válido!";
+            throw "O método Start necessita receber um array válido!";
         }
     }
 
@@ -39,7 +39,7 @@ class Carousel {
         carouselELement.style.backgroundImage = `url(img/${item.image})`;
         carouselELement.style.backgroundPosition = "center";
         carouselELement.style.backgroundSize = "cover";
-        carouselELement.style.transition = "backgroud-image 0.5s ease-in-out";
+        carouselELement.style.transition = "background-image 0.5s ease-in-out";
 
         titleElement.innerHTML = `<a href= "${item.uri}"> ${item.title}</a>`
 
